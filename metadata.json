@@ -1,0 +1,7 @@
+{
+  "name": "AdVantage AI - Professional Poster Generator",
+  "description": "A high-end advertising poster generation platform specifically designed for entrepreneurs and startups to create studio-quality marketing visuals from simple text prompts.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
